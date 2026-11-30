@@ -1,0 +1,7 @@
+{
+  "python": "D:/path/to/NextVEP-MuJoCo/python.exe",
+  "course": "D:/path/to/unpacked/official-course",
+  "models": "D:/path/to/NextVEP-MuJoCo/models.tar.gz",
+  "gatewayPort": 9000,
+  "videoPort": 8770
+}

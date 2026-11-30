@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+.noesis/
+noesis.local.json
+models.tar.gz
+.venv*/
+recordings/
